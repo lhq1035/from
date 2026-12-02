@@ -2,7 +2,7 @@ package lq;
 
 import java.util.Scanner;
 
-public class Main{
+public class day {
     // 定义一个静态整型数组arry，用于存储每个月的天数，默认为平年
     static int[] arry={31,28,31,30,31,30,31,31,30,31,30,31};
     public static void main(String[] args) {
